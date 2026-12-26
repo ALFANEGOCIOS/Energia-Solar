@@ -1,0 +1,6 @@
+{
+  "name": "Energía Solar",
+  "description": "Gestiona tu sistema solar en Cuba, calcula autonomía con pérdidas reales, monitorea energía, cotiza instalaciones y explora guías y equipos sin costos de nube.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Energía Solar</string>
+    <string name="nav_home">Inicio</string>
+    <string name="nav_analysis">Análisis</string>
+    <string name="nav_directory">Directorio</string>
+    <string name="nav_tools">Herram.</string>
+    <string name="nav_profile">Perfil</string>
+    <string name="cd_solar_house">Ilustración de vivienda con paneles solares, inversor y batería</string>
+    <string name="cd_battery_tower">Torre de almacenamiento de batería LiFePO4</string>
+    <string name="cd_guide_panels">Ilustración de paneles solares conectados en serie y paralelo</string>
+    <string name="cd_guide_battery">Ilustración comparativa entre batería LiFePO4 y AGM</string>
+    <string name="cd_back">Volver</string>
+    <string name="cd_notifications">Alertas y notificaciones</string>
+    <string name="cd_add">Agregar</string>
+    <string name="cd_delete">Eliminar</string>
+    <string name="cd_edit">Editar</string>
+    <string name="cd_share">Compartir o contactar</string>
+    <string name="cd_settings">Ajustes</string>
+    <string name="cd_refresh">Actualizar</string>
+    <string name="cd_close">Cerrar</string>
+</resources>
